@@ -82,6 +82,8 @@ export const Home = () => {
           <img
             src="https://images.unsplash.com/photo-1532092367580-3bd5bc78dd9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhcG90aGVjYXJ5JTIwaGVyYnN8ZW58MXx8fHwxNzc2NTgyMjI3fDA&ixlib=rb-4.1.0&q=80&w=1080"
             alt="Witch's Apothecary"
+            fetchPriority="high"
+            decoding="async"
             className="h-full w-full object-cover object-center opacity-40 brightness-75"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#1A1817] via-transparent to-[#1A1817]/60 mix-blend-multiply" />

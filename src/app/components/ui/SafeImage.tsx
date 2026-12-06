@@ -6,6 +6,7 @@ type SafeImageProps = {
   className?: string;
   fallbackClassName?: string;
   fallbackLabel?: string;
+  loading?: "eager" | "lazy";
 };
 
 export const SafeImage = ({
@@ -14,6 +15,7 @@ export const SafeImage = ({
   className = "",
   fallbackClassName = "",
   fallbackLabel,
+  loading = "lazy",
 }: SafeImageProps) => {
   const [hasFailed, setHasFailed] = useState(false);
   const normalizedSrc = src?.trim() ?? "";
@@ -39,6 +41,8 @@ export const SafeImage = ({
     <img
       src={normalizedSrc}
       alt={alt}
+      loading={loading}
+      decoding="async"
       className={className}
       onError={() => setHasFailed(true)}
     />

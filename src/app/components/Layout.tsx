@@ -58,8 +58,8 @@ export const Layout = () => {
             <h4 className="font-cinzel text-[#F4EFE6] text-lg mb-6">Explore</h4>
             <ul className="space-y-3">
               <li><Link to="/" className="hover:text-[#C19A5B]">The Apothecary</Link></li>
-              <li><Link to="#" className="hover:text-[#C19A5B]">Our Process</Link></li>
-              <li><Link to="#" className="hover:text-[#C19A5B]">Sourcing</Link></li>
+              <li><Link to="/shop" className="hover:text-[#C19A5B]">Explore Fragrances</Link></li>
+              <li><Link to="/contact" className="hover:text-[#C19A5B]">Contact Velune</Link></li>
             </ul>
           </div>
           <div>

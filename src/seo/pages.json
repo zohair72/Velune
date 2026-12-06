@@ -1,0 +1,25 @@
+{
+  "origin": "https://velune-woad.vercel.app",
+  "pages": {
+    "/": {
+      "title": "Velune | Oil-Based Fragrances & Apothecary Blends",
+      "heading": "Velune Oil-Based Fragrances",
+      "description": "Discover Velune's oil-based fragrances, scent notes and apothecary-inspired blends. Explore the collection and add your favourite fragrance to the Cauldron."
+    },
+    "/shop": {
+      "title": "Shop Oil-Based Fragrances | Velune",
+      "heading": "Explore the Velune Apothecary",
+      "description": "Browse Velune's oil-based fragrance collection. Compare scent notes, bottle sizes, prices and availability, then add your chosen blend to the Cauldron."
+    },
+    "/about": {
+      "title": "Our Grimoire | The Story of Velune",
+      "heading": "The Lore of Velune",
+      "description": "Read the story behind Velune, an apothecary-inspired fragrance house crafting oil-based blends with scent, memory and a touch of magic."
+    },
+    "/contact": {
+      "title": "Contact Velune | Fragrance & Order Support",
+      "heading": "Send word to the apothecary",
+      "description": "Contact Velune for fragrance enquiries, order assistance and payment questions. Find the store's available email and WhatsApp support channels."
+    }
+  }
+}

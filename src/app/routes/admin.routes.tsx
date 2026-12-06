@@ -1,19 +1,9 @@
 import type { RouteObject } from "react-router";
 import { AdminLayout } from "../layout/AdminLayout";
 import { ProtectedRoute } from "./ProtectedRoute";
-import { AdminLoginPage } from "../pages/admin/AdminLoginPage";
-import { DashboardPage } from "../pages/admin/DashboardPage";
-import { OrdersPage } from "../pages/admin/OrdersPage";
-import { OrderDetailPage } from "../pages/admin/OrderDetailPage";
-import { ProductsPage } from "../pages/admin/ProductsPage";
-import { NewProductPage } from "../pages/admin/NewProductPage";
-import { EditProductPage } from "../pages/admin/EditProductPage";
-import { InventoryPage } from "../pages/admin/InventoryPage";
-import { HistoryPage } from "../pages/admin/HistoryPage";
-import { SettingsPage } from "../pages/admin/SettingsPage";
 
 export const adminRoutes: RouteObject[] = [
-  { path: "admin/login", Component: AdminLoginPage },
+  { path: "admin/login", lazy: async () => ({ Component: (await import("../pages/admin/AdminLoginPage")).AdminLoginPage }) },
   {
     path: "admin",
     Component: ProtectedRoute,
@@ -21,15 +11,15 @@ export const adminRoutes: RouteObject[] = [
       {
         Component: AdminLayout,
         children: [
-          { index: true, Component: DashboardPage },
-          { path: "orders", Component: OrdersPage },
-          { path: "orders/:id", Component: OrderDetailPage },
-          { path: "products", Component: ProductsPage },
-          { path: "products/new", Component: NewProductPage },
-          { path: "products/:id/edit", Component: EditProductPage },
-          { path: "inventory", Component: InventoryPage },
-          { path: "history", Component: HistoryPage },
-          { path: "settings", Component: SettingsPage },
+          { index: true, lazy: async () => ({ Component: (await import("../pages/admin/DashboardPage")).DashboardPage }) },
+          { path: "orders", lazy: async () => ({ Component: (await import("../pages/admin/OrdersPage")).OrdersPage }) },
+          { path: "orders/:id", lazy: async () => ({ Component: (await import("../pages/admin/OrderDetailPage")).OrderDetailPage }) },
+          { path: "products", lazy: async () => ({ Component: (await import("../pages/admin/ProductsPage")).ProductsPage }) },
+          { path: "products/new", lazy: async () => ({ Component: (await import("../pages/admin/NewProductPage")).NewProductPage }) },
+          { path: "products/:id/edit", lazy: async () => ({ Component: (await import("../pages/admin/EditProductPage")).EditProductPage }) },
+          { path: "inventory", lazy: async () => ({ Component: (await import("../pages/admin/InventoryPage")).InventoryPage }) },
+          { path: "history", lazy: async () => ({ Component: (await import("../pages/admin/HistoryPage")).HistoryPage }) },
+          { path: "settings", lazy: async () => ({ Component: (await import("../pages/admin/SettingsPage")).SettingsPage }) },
         ],
       },
     ],

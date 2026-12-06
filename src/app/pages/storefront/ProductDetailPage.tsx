@@ -137,6 +137,7 @@ export const ProductDetailPage = () => {
             >
               <SafeImage
                 src={product.image}
+                loading="eager"
                 alt={product.name}
                 className="h-full w-full object-cover"
                 fallbackClassName="min-h-[620px]"
