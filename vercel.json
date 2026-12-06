@@ -1,5 +1,6 @@
 {
-  "cleanUrls": true,
+  "cleanUrls": false,
+  "trailingSlash": false,
   "headers": [
     {
       "source": "/:path(admin|cauldron|checkout|track-order|order-confirmation)(.*)",
@@ -13,7 +14,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "/404"
+      "destination": "/404.html"
     }
   ]
 }

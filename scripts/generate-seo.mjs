@@ -88,7 +88,7 @@ for (const page of entries) {
   // React replaces this public summary on startup; it remains useful without JavaScript.
   const summary = `<main class="min-h-screen bg-[#1A1817] px-6 py-20 text-[#F4EFE6]"><nav>${links}</nav><h1>${escape(page.heading)}</h1><p>${escape(page.description)}</p>${catalogue}</main>`;
   const html = template.replace(/<title>[\s\S]*?<\/title>/, head).replace('<div id="root"></div>', `<div id="root">${summary}</div>`);
-  const target = resolve("dist", page.path === "/" ? "index.html" : `${page.path.slice(1)}.html`);
+  const target = resolve("dist", page.path === "/" ? "index.html" : `${page.path.slice(1)}/index.html`);
   await mkdir(dirname(target), { recursive: true });
   await writeFile(target, html);
 }
